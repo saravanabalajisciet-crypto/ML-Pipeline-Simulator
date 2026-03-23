@@ -1,0 +1,8 @@
+2026-02-17 22:07:14,260 - INFO - Pipeline started.
+2026-02-17 22:07:14,261 - INFO - Row 1 validated successfully.
+2026-02-17 22:07:14,261 - ERROR - Row 2 failed validation: Invalid integer for age
+2026-02-17 22:07:14,261 - ERROR - Row 3 failed validation: Invalid float for salary
+2026-02-17 22:07:14,261 - ERROR - Row 4 failed validation: Invalid integer for id
+2026-02-17 22:07:14,261 - ERROR - Row 5 failed validation: Label must be 'yes' or 'no'
+2026-02-17 22:07:14,264 - INFO - Pipeline completed successfully.
+2026-02-17 22:07:14,265 - INFO - Report generated: {'total_rows': 5, 'valid_rows': 1, 'invalid_rows': 4, 'success_rate_percent': 20.0}

@@ -1,0 +1,4 @@
+{"row_number": 2, "error": "Invalid integer for age", "raw_data": {"id": "2", "age": "150", "salary": "40000", "label": "no"}}
+{"row_number": 3, "error": "Invalid float for salary", "raw_data": {"id": "3", "age": "30", "salary": "-500", "label": "yes"}}
+{"row_number": 4, "error": "Invalid integer for id", "raw_data": {"id": "-1", "age": "40", "salary": "20000", "label": "no"}}
+{"row_number": 5, "error": "Label must be 'yes' or 'no'", "raw_data": {"id": "4", "age": "28", "salary": "45000", "label": "maybe"}}
